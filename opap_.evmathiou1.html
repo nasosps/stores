@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Πληροφορίες Καταστήματος ΟΠΑΠ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        :root {
+            /* Προσεγγιστικά χρώματα σε στυλ ΟΠΑΠ */
+            --opap-blue: #003c7e;
+            --opap-blue-light: #0056b3;
+            --opap-green: #00a651;
+            --opap-bg: #f0f4fb;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: radial-gradient(circle at top, #ffffff 0, var(--opap-bg) 55%);
+            margin: 0;
+            padding: 20px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 24px;
+            color: var(--opap-blue);
+            letter-spacing: 0.03em;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 0;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+            overflow: hidden;
+            border: 1px solid rgba(0, 60, 126, 0.08);
+        }
+
+        /* Header χωρίς λογότυπο, μόνο επωνυμία */
+        .card-header {
+            display: flex;
+            align-items: center;
+            padding: 16px 20px;
+            background: linear-gradient(135deg, var(--opap-blue), var(--opap-blue-light));
+            color: #ffffff;
+        }
+
+        .card-header-title {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-header-title span {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .card-body {
+            padding: 18px 20px 20px 20px;
+        }
+
+        .info-row {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 6px;
+            font-size: 14px;
+        }
+
+        .info-label {
+            min-width: 90px;
+            font-weight: bold;
+            color: var(--opap-blue);
+        }
+
+        .info-value {
+            flex: 1;
+        }
+
+        .description {
+            margin-top: 14px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 6px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 10px 18px;
+            border-radius: 999px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+            background: var(--opap-green);
+            color: #ffffff;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+            transition: transform 0.08s ease, box-shadow 0.08s ease, background 0.1s ease;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: #008b45;
+            transform: translateY(-1px);
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.22);
+        }
+
+        .btn-icon {
+            font-size: 16px;
+            line-height: 1;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .card-header {
+                padding: 12px 14px;
+            }
+
+            .card-body {
+                padding: 14px 14px 16px 14px;
+            }
+
+            .info-label {
+                min-width: 80px;
+            }
+
+            .actions {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">Πληροφορίες Καταστήματος ΟΠΑΠ</h1>
+
+        <div class="card">
+            <!-- Header μόνο με επωνυμία -->
+            <div class="card-header">
+                <div class="card-header-title">
+                    <span>ΜΠΡΙΤΖΟΛΑΚΗΣ Κ ΚΑΙ Σ ΟΕ</span>
+                </div>
+            </div>
+
+            <!-- Στοιχεία καταστήματος -->
+            <div class="card-body">
+                <div class="info-row">
+                    <div class="info-label">Κατηγορία:</div>
+                    <div class="info-value">Κατάστημα ΟΠΑΠ</div>
+                </div>
+
+                <div class="info-row">
+                    <div class="info-label">Διεύθυνση:</div>
+                    <div class="info-value">Ευμαθίου 1, Ηράκλειο, 71409, ΗΡΑΚΛΕΙΟΥ</div>
+                </div>
+
+                <div class="info-row">
+                    <div class="info-label">Τηλέφωνο:</div>
+                    <div class="info-value">2810 328790</div>
+                </div>
+
+                <p class="description">
+                    Πάτησε το παρακάτω κουμπί για να ανοίξεις απευθείας διαδρομή στο Google Maps 
+                    προς το κατάστημα ΟΠΑΠ και να ξεκινήσεις πλοήγηση από συσκευή κινητού ή υπολογιστή.
+                </p>
+
+                <div class="actions">
+                    <a class="btn"
+                       href="https://www.google.com/maps/dir//%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1+%CE%9F%CE%A0%CE%91%CE%A0,+%CE%95%CF%85%CE%BC%CE%B1%CE%B8%CE%AF%CE%BF%CF%85+1,+%CE%97%CF%81%CE%AC%CE%BA%CE%BB%CE%B5%CE%B9%CE%BF+714+09/@35.2984192,25.153331,21z/data=!4m17!1m7!3m6!1s0x149a59e90e0466e1:0x38d6de98b5d166f0!2zzprOsc-EzqzPg8-EzrfOvM6xIM6fzqDOkc6g!8m2!3d35.3081959!4d25.1457318!16s%2Fg%2F11fkl2j_j8!4m8!1m0!1m5!1m1!1s0x149a59e90e0466e1:0x38d6de98b5d166f0!2m2!1d25.1457268!2d35.3081877!3e0!5m1!1e4?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <span class="btn-icon">📍</span>
+                        <span>Χάρτης / Οδηγίες στο Google Maps</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
